@@ -39,16 +39,16 @@ Um sistema desktop que roda 100% local (sem servidor, sem internet apos importac
 +---------------------------------------------------------------+
 |  Painel de Recebimento Fiscal          [Importar] [Exportar]  |
 +---------------------------------------------------------------+
-| Documentos: 314 | Lancados: 30 | Aguard: 243 | Pend: 41      |
+| Documentos: 314 | Lancados: 30 | Aguard: 243 | Pend: 41       |
 +---------------------------------------------------------------+
-|  Controle de SLA                           4 tratadas          |
-|  [========================================] Barra progresso    |
+|  Controle de SLA                           4 tratadas         |
+|  [========================================] Barra progresso   |
 |  No prazo: 0 (0.0%)              Fora: 4 (100.0%)             |
-|  Top prestadores com maior atraso:                             |
-|  EMUTUA TECNOLOGIA.. | 2 fora | 17.8d | R$ 56.323 | 1L, 1R  |
-|  GRUPO MULTILASER    | 2 fora | 2.4d  | R$ 270.046 | 2L      |
+|  Top prestadores com maior atraso:                            |
+|  EMUTUA TECNOLOGIA.. | 2 fora | 17.8d | R$ 56.323 | 1L, 1R    |
+|  GRUPO MULTILASER    | 2 fora | 2.4d  | R$ 270.046 | 2L       |
 +---------------------------------------------------------------+
-|  Pendencias prioritarias                   41 itens            |
+|  Pendencias prioritarias                   41 itens           |
 |  [Atrasada]  NFS-e 19420 - SAMEL...        R$ 46.295,04       |
 |  [Atrasada]  NFS-e 690 - SIGNIFYD...       R$ 42.408,14       |
 +---------------------------------------------------------------+
@@ -59,12 +59,12 @@ Um sistema desktop que roda 100% local (sem servidor, sem internet apos importac
 ```
 Resumo de SLA  |  4 tratadas  |  0% no prazo  |  100% fora
 +----------------------------------------------------------------+
-| Ranking por Prestador (maior gargalo primeiro)                  |
-| EMUTUA TECNOLOGIA | 2 trat | 0 OK | 2 fora | 17.8d | R$ 56k  |
-| GRUPO MULTILASER  | 2 trat | 0 OK | 2 fora | 2.4d  | R$ 270k  |
+| Ranking por Prestador (maior gargalo primeiro)                 |
+| EMUTUA TECNOLOGIA | 2 trat | 0 OK | 2 fora | 17.8d | R$ 56k    |
+| GRUPO MULTILASER  | 2 trat | 0 OK | 2 fora | 2.4d  | R$ 270k   |
 +----------------------------------------------------------------+
-| Detalhe por Nota                                                |
-| Doc 911 | NFS-e | EMUTUA... | R1(48h) | Atrasado +17.7d       |
+| Detalhe por Nota                                               |
+| Doc 911 | NFS-e | EMUTUA... | R1(48h) | Atrasado +17.7d        |
 +----------------------------------------------------------------+
 ```
 

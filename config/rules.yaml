@@ -1,0 +1,41 @@
+# Regras de alerta - US-001
+# Altere os valores abaixo sem mexer no codigo.
+
+alertas:
+  nfse_sem_tratamento:
+    descricao: "NFS-e sem tratamento (Etiqueta vazia ou S-Pedido)"
+    horas_limite: 48
+    etiquetas_pendentes:
+      - ""
+      - "S-Pedido"
+
+  nfe_intraestadual:
+    descricao: "NF-e intraestadual sem manifestacao"
+    dias_limite: 7
+
+  nfe_interestadual:
+    descricao: "NF-e interestadual sem manifestacao"
+    dias_limite: 15
+
+layout_saida:
+  colunas:
+    - "Emissao"
+    - "Numero"
+    - "Valor"
+    - "Nome/Razao Social Emitente"
+    - "CNPJ Emitente"
+    - "CNPJ Destinatario"
+    - "Etiquetas"
+    - "Anotacoes"
+
+merge:
+  chave:
+    - "numero"
+    - "cnpj_emitente"
+    - "cnpj_destinatario"
+  normalizar_cnpj: true
+
+caminhos:
+  incoming: "data/incoming"
+  outgoing: "data/outgoing"
+  database: "data/storage/fiscal_assistant.db"

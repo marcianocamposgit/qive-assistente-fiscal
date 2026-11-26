@@ -1,0 +1,19 @@
+[project]
+name = "qive-assistente-fiscal"
+version = "0.1.0"
+description = "Assistente fiscal local - importacao Qive com alertas e merge incremental"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+fiscal = "fiscal_app.main:main"
